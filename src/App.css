@@ -1,0 +1,119 @@
+/* ── Google Font ────────────────────────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+/* ── Root Variables ─────────────────────────────────────────────────────────── */
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --success: #16a34a;
+  --surface: #ffffff;
+  --bg: #f1f5f9;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #64748b;
+  --radius: 12px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ── Navbar ─────────────────────────────────────────────────────────────────── */
+.navbar {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  box-shadow: 0 2px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* ── Card ───────────────────────────────────────────────────────────────────── */
+.card {
+  background: var(--surface);
+  border-radius: var(--radius) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07) !important;
+}
+
+/* ── Section labels ─────────────────────────────────────────────────────────── */
+.section-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--primary);
+  border-bottom: 2px solid #dbeafe;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+/* ── Form controls ──────────────────────────────────────────────────────────── */
+.form-control, .input-group-text {
+  border-radius: 8px !important;
+  border: 1.5px solid var(--border);
+  font-size: 0.9rem;
+}
+.form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+.form-label {
+  font-size: 0.83rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* ── GUID info box ──────────────────────────────────────────────────────────── */
+.guid-info-box {
+  background: #eff6ff;
+  border: 1.5px solid #bfdbfe;
+  font-size: 0.83rem;
+  color: #1e40af;
+  border-radius: 8px;
+}
+.guid-code {
+  font-size: 0.78rem;
+  color: var(--primary-dark);
+  word-break: break-all;
+}
+
+/* ── Buttons ────────────────────────────────────────────────────────────────── */
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.15s;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-1px);
+}
+.btn-outline-secondary {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* ── Success screen ─────────────────────────────────────────────────────────── */
+.success-card {
+  text-align: center;
+}
+.success-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background: #dcfce7;
+  color: #16a34a;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: 700;
+}
+.result-box {
+  background: #f8fafc;
+  border: 1.5px solid var(--border);
+}
+.guid-box {
+  background: #eff6ff;
+  border: 1.5px solid #bfdbfe;
+}
